@@ -25,3 +25,7 @@ SELECT SupplierID, COUNT(*) FROM northwind.products GROUP BY SupplierID;
 -- Question 7
 -- What is the category ID of each category and the average price of each item in the category?
 SELECT CategoryID, AVG(UnitPrice) FROM northwind.products GROUP BY CategoryID;
+
+-- Question 8
+-- For suppliers that provide at least 5 items to Northwind, what is the supplier ID of each supplier and the number of items they supply?
+SELECT SupplierID, COUNT(*) AS ItemCount FROM northwind.products GROUP BY SupplierID HAVING ItemCount >= 5;
