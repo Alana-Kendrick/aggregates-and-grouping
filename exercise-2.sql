@@ -12,3 +12,6 @@ SELECT AVG(UnitPrice) FROM northwind.products;
 
 -- Question 5
 SELECT MAX(UnitPrice) FROM northwind.products;
+
+-- Question 6
+SELECT SupplierID, COUNT(*) FROM northwind.products GROUP BY SupplierID;
