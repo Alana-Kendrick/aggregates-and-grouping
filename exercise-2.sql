@@ -9,3 +9,6 @@ SELECT MIN(UnitPrice) FROM northwind.products;
 
 -- Question 4
 SELECT AVG(UnitPrice) FROM northwind.products;
+
+-- Question 5
+SELECT MAX(UnitPrice) FROM northwind.products;
